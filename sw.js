@@ -1,6 +1,6 @@
 'use strict';
-const CACHE='morningfit-offline-v4';
-const ASSETS=['./','./index.html','./style.css','./style.css?v=4','./app.js','./app.js?v=4','./manifest.json','./icon-192.png','./icon-512.png'];
+const CACHE='morningfit-offline-v5';
+const ASSETS=['./','./index.html','./style.css','./style.css?v=5','./app.js','./app.js?v=5','./manifest.json','./icon-192.png','./icon-512.png','./exercise-photos-a.webp','./exercise-photos-b.webp'];
 const absolute=path=>new URL(path,self.registration.scope).href;
 self.addEventListener('install',event=>{
   event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(ASSETS.map(path=>new Request(absolute(path),{cache:'reload'})))).then(()=>self.skipWaiting()));
