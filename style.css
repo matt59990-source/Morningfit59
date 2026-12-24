@@ -3,3 +3,59 @@
 @media(max-width:850px){.layout{display:block}.sidebar{display:none}.topbar{height:64px;padding:0 18px}.brand-logo{width:38px;height:38px}main{padding:24px 16px calc(105px + env(safe-area-inset-bottom))}.bottom-nav{display:grid;grid-template-columns:repeat(5,1fr);position:fixed;bottom:0;left:0;right:0;z-index:25;background:#151c19f5;backdrop-filter:blur(14px);border-top:1px solid var(--stroke);padding:7px 5px calc(8px + env(safe-area-inset-bottom))}.bottom-nav .nav-btn{flex-direction:column;gap:5px;align-items:center;justify-content:center;padding:8px 3px;border-radius:10px;font-size:.72rem;min-height:56px}.bottom-nav .nav-icon{font-size:1.25rem}.bottom-nav .nav-btn.active{background:transparent;color:var(--lime)}#toast{bottom:calc(88px + env(safe-area-inset-bottom))}.session-sticky{bottom:calc(78px + env(safe-area-inset-bottom));}.grid,.split{grid-template-columns:1fr}.page-title{margin-bottom:18px}.card{padding:17px}.hero{padding:20px}.session-card{padding:17px}.ring{width:106px}.ring:before{inset:8px}.ring-content b{font-size:1.55rem}.ring-content small{font-size:.68rem}.metric{padding:13px}.metric b{font-size:1.52rem}.metric span{font-size:.76rem}.page-title h1{font-size:2.15rem}.hero-content{gap:10px}.hero .primary{margin-top:16px}.week-grid{gap:5px}.day{min-height:67px}.section-title h2{font-size:1.25rem}}
 @media(max-width:370px){.hero-content{grid-template-columns:1fr}.ring{display:none}.metric-grid{gap:5px}.metric{padding:10px}.week-grid{gap:3px}.day{padding:8px 1px}.form-grid{grid-template-columns:1fr}.two-actions{grid-template-columns:1fr}.choice.days{gap:3px}.choice.days button{font-size:.78rem}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+
+/* MorningFit V4 — séance guidée, priorité à une seule action. */
+.bottom-nav{grid-template-columns:repeat(3,minmax(0,1fr))}
+.coach-session{max-width:680px;margin-inline:auto;gap:14px}
+.coach-session .session-head{align-items:center}
+.coach-session .session-head .ghost{min-height:44px}
+.movement-track{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;margin-top:12px}
+.movement-track span{height:28px;display:grid;place-items:center;background:var(--panel);color:var(--muted);font-size:.77rem;font-weight:800;border:1px solid var(--stroke);border-radius:8px}
+.movement-track .complete{background:#cffa6019;color:var(--lime);border-color:#9cbe43}
+.movement-track .current{color:#152015;background:var(--lime);border-color:var(--lime)}
+.coach-card{background:linear-gradient(160deg,#26362b 0%,var(--panel) 52%);padding:22px}
+.exercise-focus{text-align:center;display:grid;gap:10px;padding:8px 0 16px}
+.exercise-focus h2{font-size:clamp(1.7rem,5vw,2.4rem);line-height:1.15;letter-spacing:-.05em;overflow-wrap:anywhere}
+.exercise-focus .step-count{max-width:140px;width:100%;margin:1px auto 0}
+.rep-target{display:flex;flex-direction:column;justify-content:center;align-items:center;padding:8px 0 4px;color:var(--lime)}
+.rep-target b{font-size:clamp(4.6rem,13vw,7.2rem);line-height:.98;font-variant-numeric:tabular-nums;font-weight:880;letter-spacing:-.08em}
+.rep-target span{color:#d7e3cf;font-size:1rem;font-weight:650;margin-top:6px}
+.coach-tip{background:#10181288;border:1px solid #718a4f55;border-radius:12px;padding:10px 12px;color:#dcf7aa;text-align:left}
+.coach-tip strong{font-size:.94rem}.coach-tip p{font-size:.85rem;color:var(--muted);line-height:1.4;margin-top:3px}
+.coach-form{display:grid;gap:13px}
+.session-adjust{border-radius:12px;border:1px solid var(--stroke);background:#11191670}
+.session-adjust summary,.quiet-options summary{cursor:pointer;min-height:44px;display:flex;align-items:center;justify-content:space-between;gap:10px;font-weight:700;color:var(--text);list-style:none;padding:10px 13px;font-size:.92rem}
+.session-adjust summary::-webkit-details-marker,.quiet-options summary::-webkit-details-marker{display:none}
+.session-adjust summary:after,.quiet-options summary:after{content:"＋";color:var(--lime);font-size:1.2rem;font-weight:650}
+.session-adjust[open] summary:after,.quiet-options[open] summary:after{content:"−"}
+.adjust-body{display:grid;gap:9px;padding:0 12px 12px}
+.adjust-body label{margin:0}
+.adjust-body small{display:block}
+.effort-heading{text-align:center;line-height:1.35}
+.effort-heading span{font-size:.83rem;color:var(--muted)}
+.effort-options{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}
+.effort{border:1px solid var(--stroke);min-height:91px;border-radius:14px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;padding:9px 3px;color:var(--text);background:var(--panel2);line-height:1.18}
+.effort b{font-size:.88rem}.effort small{font-size:.67rem;color:#c5d0c8}
+.effort-face{width:26px;height:26px;border-radius:50%;font-weight:850;font-size:1.08rem;display:grid;place-items:center;background:#405b42;color:#bff4ac}
+.effort.balanced{background:#cef960;color:#152015;border-color:#cef960;box-shadow:0 6px 22px #a0db2520}
+.effort.balanced .effort-face{background:#263b19;color:#cef960}.effort.balanced small{color:#36442d}
+.effort.hard .effort-face{background:#6e4436;color:#ffd2af}
+.effort:active{transform:scale(.97)}
+.effort-note{text-align:center;font-size:.78rem}
+.quiet-options{padding:3px 12px}
+.quiet-options[open]{padding-bottom:15px}.quiet-options .two-actions{padding:6px 0 0}
+#advanced-settings[open]{padding:4px 16px 14px}
+.rest-card{text-align:center;display:grid;gap:14px;padding:24px;place-items:center;background:radial-gradient(circle at 50% 35%,#30482c,var(--panel) 69%)}
+.rest-top{display:grid;gap:7px;place-items:center}
+.rest-top h2{font-size:1.65rem;letter-spacing:-.045em}.rest-top p{color:var(--muted);font-size:.88rem}
+.rest-ring{--remaining:100%;width:min(235px,75vw);aspect-ratio:1;border-radius:50%;background:conic-gradient(var(--lime) 0% var(--remaining),#415044 var(--remaining) 100%);display:grid;place-items:center;position:relative}
+.rest-ring:before{content:"";position:absolute;inset:10px;background:#1a2820;border-radius:50%}
+.rest-inner{z-index:1;display:grid;gap:6px;line-height:1}.rest-inner b{font-size:clamp(3.2rem,11vw,4.7rem);font-weight:850;letter-spacing:-.08em;color:var(--lime);font-variant-numeric:tabular-nums}
+.rest-inner small{color:var(--muted)}
+.rest-next{border:1px solid var(--stroke);border-radius:14px;background:#151d19;width:100%;padding:12px;display:grid;gap:3px;text-align:left}
+.rest-next strong{font-size:1.1rem}.rest-next span:last-child{font-size:.86rem;color:var(--muted)}
+.finish-card{text-align:center;place-items:center}.finish-card p{max-width:100%}.finish-card .session-adjust{width:100%;text-align:left}
+.finish-trophy{border:2px solid #b2ee56;background:#cffa6020;color:var(--lime);width:74px;height:74px;border-radius:50%;display:grid;place-items:center;font-size:2.4rem;font-weight:800}
+@media(max-width:850px){.bottom-nav{grid-template-columns:repeat(3,minmax(0,1fr))}.coach-session{gap:12px}.coach-card{padding:15px}.exercise-focus{gap:8px;padding:3px 0 12px}.rep-target{padding:5px 0 2px}.rest-card{padding:17px;gap:12px}.coach-session .session-head h1{font-size:1.5rem!important}.movement-track{gap:5px;margin-top:9px}}
+@media(max-width:370px){.effort b{font-size:.77rem}.effort small{font-size:.59rem}.effort{min-height:84px}.rest-ring{width:min(207px,73vw)}}
+@media(prefers-reduced-motion:reduce){.effort:active{transform:none}}
