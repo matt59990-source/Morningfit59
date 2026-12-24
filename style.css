@@ -81,3 +81,60 @@
 .guide-photo-wrap small{font-size:.76rem}
 @media(max-width:850px){.exercise-visual-row{gap:10px;max-width:390px}.active-move-photo{max-width:185px}.photo-cue{font-size:.88rem}.rest-next{padding:10px}}
 @media(max-width:370px){.exercise-visual-row{gap:8px}.exercise-visual-row .rep-target b{font-size:3.7rem}.exercise-visual-row .rep-target span{font-size:.82rem}}
+
+
+/* MorningFit V6 — deux formats, déroulé, actions d'arrêt et aperçu des exercices. */
+.exercise-photo[data-photo-sheet="c"]{background-image:url('exercise-photos-c.webp')}
+.mode-picker{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:17px 0 7px}
+.mode-card{display:flex;flex-direction:column;align-items:flex-start;text-align:left;gap:4px;padding:13px 12px;border:1px solid var(--stroke);border-radius:14px;background:#111916;color:var(--text);min-width:0;min-height:110px}
+.mode-card.selected{border:2px solid var(--lime);padding:12px 11px;background:linear-gradient(145deg,#334927,#1b261e)}
+.mode-icon{font-size:1.2rem;color:var(--lime);line-height:1}.mode-card strong{font-size:1.03rem;letter-spacing:-.03em}.mode-card small{font-size:.77rem;line-height:1.32;color:var(--muted)}
+.mode-time{font-size:.79rem;font-weight:750;color:#cceaa4;margin-top:auto}
+.mode-note{font-size:.84rem;line-height:1.4;color:var(--muted);margin:7px 0 12px}
+.home-actions{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:9px;align-items:center;margin-top:12px}
+.home-actions .primary{grid-column:1/-1;margin-top:0}.home-actions:has(.stop-button) .primary{grid-column:auto}
+.stop-button{display:inline-flex;align-items:center;justify-content:center;min-height:43px;white-space:nowrap;gap:4px;padding:9px 13px;border:1px solid #9a5c50;border-radius:11px;color:#ffd2c5;background:#70403635;font-weight:750;font-size:.86rem}
+.stop-button:hover,.stop-button:focus-visible{background:#70403680;outline-color:#ffc6b3}
+.stop-choices{display:grid;gap:9px;margin:18px 0 12px}.stop-choices .reset-session{color:#ffd2c5;border-color:#87574c}
+.plan-button{width:100%;margin-top:8px;display:flex;align-items:center;justify-content:center;gap:8px;min-height:44px}
+.coach-session>.plan-button{margin-top:0}.plan-button span{font-size:1.15rem;color:var(--lime)}
+.plan-preview>.section-title{margin-bottom:5px}.plan-preview>.workout-list{margin-top:9px}
+.exercise-preview{display:grid;grid-template-columns:65px minmax(0,1fr) auto;align-items:center;gap:10px;width:100%;text-align:left;color:var(--text);background:transparent;border:none;border-bottom:1px solid var(--stroke);border-radius:0;padding:13px 0;cursor:pointer}
+.exercise-preview:last-child{border-bottom:0}
+.exercise-preview:hover{background:#ffffff06}
+.timeline-thumb{width:100%;min-width:0}.timeline-thumb .exercise-photo{border-radius:9px}
+.preview-desc{min-width:0;display:grid;gap:4px}.preview-desc strong{font-size:.96rem;line-height:1.25;overflow-wrap:anywhere}
+.preview-desc span{font-size:.81rem;line-height:1.38;color:#d4dfd5;overflow-wrap:anywhere}
+.preview-desc small{font-size:.75rem;color:var(--muted)}
+.preview-count{display:grid;gap:3px;justify-items:end;font-weight:800;color:var(--lime);font-size:.96rem;white-space:nowrap}
+.preview-count small{font-size:1.25rem;color:var(--muted);line-height:1}
+.plan-summary{display:grid;gap:3px;background:#263a29;border:1px solid #78934765;border-radius:12px;padding:12px;margin:12px 0;color:#e8f4dc}
+.plan-summary span{font-size:.87rem;color:#c7e4b7}
+.timeline{display:grid;gap:8px;margin:12px 0}
+.timeline-row{display:grid;grid-template-columns:19px minmax(0,1fr) auto;align-items:start;gap:8px;padding:11px 8px;border:1px solid var(--stroke);border-radius:10px;background:#11191665}
+.timeline-dot{border:1px solid #698170;background:#25342b;border-radius:50%;width:17px;height:17px;font-size:.69rem;color:var(--lime);display:grid;place-items:center;margin-top:2px}
+.timeline-info{display:grid;gap:4px;min-width:0}.timeline-info strong{font-size:.9rem;line-height:1.25}.timeline-info span{font-size:.78rem;line-height:1.4;color:var(--muted);overflow-wrap:anywhere}
+.timeline-time{font-size:.77rem;font-weight:750;white-space:nowrap;color:#cee4c5;margin-top:2px}
+.timeline-row.current{border-color:#b3e955;background:#cffa6010}.timeline-row.completed .timeline-dot{background:#cffa60;color:#182114;border-color:#cffa60}
+.timeline-row.skipped{opacity:.7}.timeline-group{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:4px;color:#d7e8d3;font-size:.9rem;margin:10px 0 5px}
+.timeline-group small{font-weight:550;color:var(--muted)}
+.timeline-detail{border:1px solid var(--stroke);border-radius:12px;background:#18231c;overflow:hidden}
+.timeline-detail summary{display:grid;grid-template-columns:65px minmax(0,1fr) auto;gap:9px;align-items:center;padding:11px;cursor:pointer;list-style:none}
+.timeline-detail summary::-webkit-details-marker{display:none}
+.timeline-summary-text{display:grid;gap:4px;min-width:0}.timeline-summary-text strong{font-size:.95rem;line-height:1.25;overflow-wrap:anywhere}
+.timeline-summary-text small{font-size:.78rem;line-height:1.35;color:var(--muted);overflow-wrap:anywhere}
+.timeline-status{display:grid;gap:3px;justify-items:end;color:var(--lime);font-weight:750;font-size:.82rem;white-space:nowrap}
+.timeline-status:after{content:"＋";color:var(--muted);font-size:1.05rem;line-height:1}
+.timeline-detail[open] .timeline-status:after{content:"−"}
+.timeline-expanded{padding:0 12px 12px;border-top:1px solid var(--stroke);display:grid;gap:6px}
+.timeline-expanded .guide-photo{width:min(100%,260px)}
+.timeline-expanded .hint{margin:2px 0}.timeline-expanded .list-clean li{font-size:.84rem}
+.timeline-expanded .timeline-row{padding:9px 7px}
+.hiit-ring{width:min(100%,205px);justify-self:center;align-self:center}
+.hiit-ring:before{inset:8px}.hiit-ring .rest-inner b{font-size:clamp(2rem,7.8vw,3.8rem)}
+.hiit-ring .rest-inner small{font-size:.76rem}.hiit-card .exercise-focus{gap:10px}.hiit-visual{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.hiit-note{text-align:center}.feedback-box{width:100%;display:grid;gap:8px;text-align:center}.feedback-box .effort{min-height:55px}
+.stop-choices button:disabled{opacity:.45;cursor:not-allowed}
+@media(max-width:850px){.hero .home-actions .primary{margin-top:0}.mode-picker{gap:8px}.mode-card{min-height:113px}.plan-preview .exercise-preview{grid-template-columns:59px minmax(0,1fr) auto;gap:8px}.coach-session .session-head{gap:8px}.hiit-ring .rest-inner b{font-size:clamp(2rem,8vw,3.4rem)}.timeline-detail summary{grid-template-columns:54px minmax(0,1fr) auto;gap:8px;padding:9px}.timeline-expanded{padding:0 9px 10px}}
+@media(max-width:370px){.mode-card strong{font-size:.9rem}.mode-card small{font-size:.73rem}.exercise-preview .preview-desc strong{font-size:.87rem}.preview-desc span{font-size:.77rem}.preview-count{font-size:.85rem}.timeline-detail summary{grid-template-columns:47px minmax(0,1fr) auto}.timeline-time,.timeline-status{font-size:.72rem}.hiit-ring .rest-inner b{font-size:2rem}.stop-button{font-size:.81rem;padding:8px 10px}}
+

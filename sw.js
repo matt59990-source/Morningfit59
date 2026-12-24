@@ -1,6 +1,6 @@
 'use strict';
-const CACHE='morningfit-offline-v5.1';
-const ASSETS=['./','./index.html','./style.css','./style.css?v=5.1','./app.js','./app.js?v=5.1','./manifest.json','./icon-192.png','./icon-512.png','./exercise-photos-a.webp','./exercise-photos-b.webp'];
+const CACHE='morningfit-offline-v6';
+const ASSETS=['./','./index.html','./style.css','./style.css?v=6','./app.js','./app.js?v=6','./manifest.json','./icon-192.png','./icon-512.png','./exercise-photos-a.webp','./exercise-photos-b.webp','./exercise-photos-c.webp'];
 const absolute=path=>new URL(path,self.registration.scope).href;
 self.addEventListener('install',event=>{
   event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(ASSETS.map(path=>new Request(absolute(path),{cache:'reload'})))).then(()=>self.skipWaiting()));
@@ -33,3 +33,4 @@ self.addEventListener('fetch',event=>{
     event.respondWith(networkFirst(request,false));
   }
 });
+
